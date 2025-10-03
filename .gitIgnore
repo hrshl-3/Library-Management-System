@@ -1,0 +1,14 @@
+# IDE and Editor Configuration
+.idea/
+.vscode/
+
+# Compiled Output and Build Artifacts
+out/
+*.class
+
+# Dependencies/Sensitive Files (if created later)
+lib/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
